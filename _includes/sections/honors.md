@@ -1,6 +1,6 @@
 <span class='anchor' id='honors'></span>
 
-<h2 class="section-heading">🎖 Honors and Awards</h2>
+<h2 class="section-heading">Honors and Awards</h2>
 
 - 2026 Upenn Outstanding Research Award
 - 2025 AAAI 2026 Scholarship 

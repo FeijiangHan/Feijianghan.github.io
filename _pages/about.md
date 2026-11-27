@@ -49,14 +49,15 @@ My past work spans three complementary directions:
   </div>
 </div>
 
-I am also the co-founder of [Savable Koupon AI](https://www.koupon.ai/), where we work on AI-powered price tracking, product analysis, and recommendation systems for e-commerce. I also serve as a reviewer for conferences including **NIPS**, **ICLR**, **ICML**, **ACL**, **CVPR**, **COLM**, and **AAAI**.
+I am also the co-founder of Savable AI, where we work on AI-powered price tracking, product analysis, and recommendation systems for e-commerce. I also serve as a reviewer for conferences including **NIPS**, **ICLR**, **ICML**, **ACL**, **CVPR**, **COLM**, and **AAAI**.
 
 
 <!-- You can find my publications on <a href='https://scholar.google.com.hk/citations?user=PEJ5x3EAAAAJ'> Google Scholar</a>. -->
 
 If our research interests align and you would like to collaborate, ask for advice, or explore mentorship, please send me an email at **feijhan[at]umd.edu** (it's <span id="contact-local-time" data-timezone="{{ site.contact_timezone | default: 'China' }}">—</span> for me right now).
 
-<p style="color: #DC2626; margin-top: 0.8em;"><strong>I am actively looking for a 2027 Summer internship.</strong> If you think my work aligns with your team's, please feel free to reach out by email!</p>
+<p style="color: #DC2626; margin-top: 0.8em;"><s>I am actively looking for a 2027 Summer internship. If you think my work aligns with your team's, please feel free to reach out by email!</s></p>
+<p style="color: #DC2626; margin-top: 0.4em;"><strong>I will intern at Google (Sunnyvale, CA) in Summer 2027. Looking forward to connecting!</strong></p>
 
 {% include sections/news.md %}
 
