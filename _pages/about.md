@@ -56,8 +56,8 @@ I am also the co-founder of Savable AI, where we work on AI-powered price tracki
 
 If our research interests align and you would like to collaborate, ask for advice, or explore mentorship, please send me an email at **feijhan[at]umd.edu** (it's <span id="contact-local-time" data-timezone="{{ site.contact_timezone | default: 'China' }}">—</span> for me right now).
 
-<p style="color: #DC2626; margin-top: 0.8em;"><s>I am actively looking for a 2027 Summer internship. If you think my work aligns with your team's, please feel free to reach out by email!</s></p>
-<p style="color: #DC2626; margin-top: 0.4em;"><strong>I will intern at Google (Sunnyvale, CA) in Summer 2027. Looking forward to connecting!</strong></p>
+<p><s>I am actively looking for a 2027 Summer internship. If you think my work aligns with your team's, please feel free to reach out by email!</s></p>
+<p>I will intern at Google (Sunnyvale, CA) in Summer 2027. Looking forward to connecting!</p>
 
 {% include sections/news.md %}
 
