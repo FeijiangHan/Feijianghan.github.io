@@ -2,7 +2,7 @@
 layout: null
 sitemap: false
 ---
-# Feijiang Han
+# Feijiang Han 韩非江
 
 > Research homepage and writing by Feijiang Han, a CS PhD student at the University of Maryland and a University of Pennsylvania alumnus. Research interests include actionable mechanistic interpretability, language models, model adaptation, and self-improving AI agents.
 
