@@ -10,11 +10,11 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a first-year CS Ph.D. student at the University of Maryland <img src="/images/umd.webp" width="64" height="64" decoding="async" alt="" class="inline-logo">, working with [Prof. Furong Huang](https://furong-huang.com/) and collaborating with [Prof. Sarah Wiegreffe](https://sarahwie.github.io/). I received my master’s degree from the University of Pennsylvania <img src="/images/upenn.webp" width="64" height="55" decoding="async" alt="" class="inline-logo">, where I worked with [Prof. Chris Callison-Burch](https://www.cis.upenn.edu/~ccb/), [Prof. Lyle Ungar](https://www.cis.upenn.edu/~ungar/), [Delip Rao](https://deliprao.com/), and [Dr. Xiaodong Yu](https://www.xiaodongyu.me/).
+I am a first-year CS Ph.D. student at the University of Maryland <img src="/images/umd.webp" width="64" height="64" decoding="async" alt="" class="inline-logo">, working with [Prof. Furong Huang](https://furong-huang.com/) and collaborating with [Prof. Sarah Wiegreffe](https://sarahwie.github.io/). I received my master’s degree from the University of Pennsylvania <img src="/images/upenn.webp" width="64" height="55" decoding="async" alt="" class="inline-logo">, where I worked with [Prof. Chris Callison-Burch](https://www.cis.upenn.edu/~ccb/), [Prof. Lyle Ungar](https://www.cis.upenn.edu/~ungar/), [Delip Rao](https://deliprao.com/), and [Dr. Xiaodong Yu](https://www.xiaodongyu.me/). In Summer 2027, I will intern at Google in Sunnyvale, CA.
 
 **Goal:** Build mechanism-guided AI systems that can understand the world, improve themselves, and still remain understandable and controllable to humans. 
 
-**Research Topics:** {LLMs, VLMs, Agents, Cognitive Science}
+**Research Topics:** {LLMs, Mechanistic Interpretability, Agents}
 
 **Research Questions:**
 - **Model level:** How can we understand models more accurately, including how knowledge is stored, how training dynamics shape representations, how fine-tuning changes behavior, and how attention, circuits, and other internal structures interact? Can these insights serve as first principles for designing better AI systems, from training to collaboration to self-evolution?
@@ -55,9 +55,6 @@ I am also the co-founder of Savable AI, where we work on AI-powered price tracki
 <!-- You can find my publications on <a href='https://scholar.google.com.hk/citations?user=PEJ5x3EAAAAJ'> Google Scholar</a>. -->
 
 If our research interests align and you would like to collaborate, ask for advice, or explore mentorship, please send me an email at **feijhan[at]umd.edu** (it's <span id="contact-local-time" data-timezone="{{ site.contact_timezone | default: 'China' }}">—</span> for me right now).
-
-<p><s>I am actively looking for a 2027 Summer internship. If you think my work aligns with your team's, please feel free to reach out by email!</s></p>
-<p>I will intern at Google (Sunnyvale, CA) in Summer 2027. Looking forward to connecting!</p>
 
 {% include sections/news.md %}
 

@@ -43,19 +43,3 @@
   category: Research Explorations
   featured: true
   image: /images/social/llm-cs-rankings.png
-- id: ica-proposal
-  path: /reports/ica-proposal.html
-  title: "Interpretable directions in LLM hidden states"
-  description: "A CMSC838B project proposal on finding interpretable directions in language model activations by directly optimizing non-Gaussianity."
-  language: en
-  type: WebPage
-  featured: false
-  image: /images/social/ica-proposal.png
-- id: reviewer-comparison
-  path: /papers/reviewer_comparison.html
-  title: "AI Reviewer Persona Comparison — ICLR Experiment Dashboard"
-  description: "An interactive dashboard comparing AI reviewer configurations, score alignment, decision accuracy, diversity, and cost in an ICLR review experiment."
-  language: en
-  type: WebPage
-  featured: false
-  image: /images/social/reviewer-comparison.png

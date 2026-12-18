@@ -46,7 +46,7 @@ class Metadata(HTMLParser):
 site = Path(sys.argv[1] if len(sys.argv) > 1 else '_site')
 paths = ['', 'writing/', 'notes/', 'reports/agentic-rl/', 'reports/embodied-ai-reading-plan.html',
          'reports/diffusion_tutorial.html', 'reports/ai-reviewer.html',
-         'reports/llm_cs_rankings.html', 'reports/ica-proposal.html', 'papers/reviewer_comparison.html']
+         'reports/llm_cs_rankings.html']
 for path in paths:
     file = site / path
     if file.is_dir():
