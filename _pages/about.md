@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a first-year CS Ph.D. student at the University of Maryland <img src="/images/umd.webp" width="64" height="64" decoding="async" alt="" class="inline-logo">, working with [Prof. Furong Huang](https://furong-huang.com/) and collaborating with [Prof. Sarah Wiegreffe](https://sarahwie.github.io/). I received my master’s degree from the University of Pennsylvania <img src="/images/upenn.webp" width="64" height="55" decoding="async" alt="" class="inline-logo">, where I worked with [Prof. Chris Callison-Burch](https://www.cis.upenn.edu/~ccb/), [Prof. Lyle Ungar](https://www.cis.upenn.edu/~ungar/), [Delip Rao](https://deliprao.com/), and [Dr. Xiaodong Yu](https://www.xiaodongyu.me/). In Summer 2027, I will intern at Google in Sunnyvale, CA.
+I am a first-year CS Ph.D. student at the University of Maryland <img src="/images/umd.webp" width="64" height="64" decoding="async" alt="" class="inline-logo">, working with [Prof. Furong Huang](https://furong-huang.com/) and collaborating with [Prof. Sarah Wiegreffe](https://sarahwie.github.io/). I received my master’s degree from the University of Pennsylvania <img src="/images/upenn.webp" width="64" height="55" decoding="async" alt="" class="inline-logo">, where I worked with [Prof. Chris Callison-Burch](https://www.cis.upenn.edu/~ccb/), [Prof. Lyle Ungar](https://www.cis.upenn.edu/~ungar/), [Delip Rao](https://deliprao.com/), and [Dr. Xiaodong Yu](https://www.xiaodongyu.me/). In Summer 2027, I will intern at Google in Sunnyvale, CA. I will serve as an Associate Chair for **ICML 2027**. I also serve as a reviewer for conferences including **NIPS**, **ICLR**, **ICML**, **ACL**, **CVPR**, **COLM**, and **AAAI**.
 
 **Goal:** Build mechanism-guided AI systems that can understand the world, improve themselves, and still remain understandable and controllable to humans. 
 
@@ -48,8 +48,6 @@ My past work spans three complementary directions:
     </ul>
   </div>
 </div>
-
-I will serve as an Associate Chair for **ICML 2027**. I also serve as a reviewer for conferences including **NIPS**, **ICLR**, **ICML**, **ACL**, **CVPR**, **COLM**, and **AAAI**.
 
 <!-- You can find my publications on <a href='https://scholar.google.com.hk/citations?user=PEJ5x3EAAAAJ'> Google Scholar</a>. -->
 
