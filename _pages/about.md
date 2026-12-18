@@ -49,7 +49,7 @@ My past work spans three complementary directions:
   </div>
 </div>
 
-I am also the co-founder of Savable AI, where we work on AI-powered price tracking, product analysis, and recommendation systems for e-commerce. I also serve as a reviewer for conferences including **NIPS**, **ICLR**, **ICML**, **ACL**, **CVPR**, **COLM**, and **AAAI**.
+I will serve as an Associate Chair for **ICML 2027**. I am also the co-founder of Savable AI, where we work on AI-powered price tracking, product analysis, and recommendation systems for e-commerce. I also serve as a reviewer for conferences including **NIPS**, **ICLR**, **ICML**, **ACL**, **CVPR**, **COLM**, and **AAAI**.
 
 
 <!-- You can find my publications on <a href='https://scholar.google.com.hk/citations?user=PEJ5x3EAAAAJ'> Google Scholar</a>. -->
