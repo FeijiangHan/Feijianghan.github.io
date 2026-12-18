@@ -24,7 +24,7 @@
 <div class="paper-box" data-paper-id="ica-lens" data-interest="1" data-highlight="{% if site.data.publication-highlights contains 'ica-lens' %}true{% else %}false{% endif %}">
 
 <div class='paper-box-image'>
-<div><div class="badge">arXiv 2026</div><a href="https://arxiv.org/abs/2606.11722" target="_blank"><img src="/images/ica_example.webp" alt="Non-Gaussian interpretable directions in LLM activations" class="paper-image-hover" width="900" height="487" decoding="async" loading="lazy"></a></div></div>
+<div><div class="badge">ICLR 2027</div><a href="https://arxiv.org/abs/2606.11722" target="_blank"><img src="/images/ica_example.webp" alt="Non-Gaussian interpretable directions in LLM activations" class="paper-image-hover" width="900" height="487" decoding="async" loading="lazy"></a></div></div>
 
 <div class='paper-box-text' markdown="1">
 
