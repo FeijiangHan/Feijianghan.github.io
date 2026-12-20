@@ -45,7 +45,7 @@ class Metadata(HTMLParser):
 
 
 site = Path(sys.argv[1] if len(sys.argv) > 1 else '_site')
-paths = ['', 'writing/', 'notes/', 'reports/agentic-rl/', 'reports/embodied-ai-reading-plan.html',
+paths = ['', 'notes/', 'reports/agentic-rl/', 'reports/embodied-ai-reading-plan.html',
          'reports/diffusion_tutorial.html', 'reports/ai-reviewer.html',
          'reports/llm_cs_rankings.html']
 for path in paths:
@@ -66,7 +66,7 @@ home = (site / 'index.html').read_text()
 for post in ('2115463997537255835', '6a300c2e00000000060363b6', '6983f11e000000000d009446'):
     assert post in home, ('missing community post', post)
 assert '<h2 class="section-heading">Resources</h2>' in home
-assert home.count('<h1') == 1 and 'href="/writing/"' in home and 'href="/notes/"' in home
+assert home.count('<h1') == 1 and 'href="/writing/"' not in home and 'href="/notes/"' in home
 assert 'Community discussions</' not in home
 assert 'href="/#resources"' in home
 assert 'class="chinese-notes-scroll"' in home
@@ -124,7 +124,9 @@ references = ResourceReferences()
 references.feed(home)
 for resource, post in [('agentic-rl', '2115463997537255835'), ('paperforge', '6a300c2e00000000060363b6'), ('best-papers', '6983f11e000000000d009446')]:
     assert any(post in url for url in references.links['resource-' + resource]), ('discussion mismatch', resource)
-assert len(references.links) == 7
+resource_count = len(re.findall(r'^- id: ', (data_dir / 'resources.yml').read_text(encoding='utf-8'), re.M))
+assert len(references.links) == resource_count
+assert 'diffusion_tutorial' not in home and 'ai-reviewer' not in home
 guide = (site / 'reports/agentic-rl/index.html').read_text()
 assert 'id="full-reading-outline"' in guide
 assert guide.count('<section><h3>') == 9
@@ -132,16 +134,18 @@ assert guide.count('<section><h3>') == 9
 robots = RobotFileParser()
 robots.parse((site / 'robots.txt').read_text().splitlines())
 for bot in ('Googlebot', 'bingbot', 'OAI-SearchBot'):
-    assert robots.can_fetch(bot, 'https://feijianghan.com/writing/')
+    assert robots.can_fetch(bot, 'https://feijianghan.com/notes/')
 assert robots.site_maps() == ['https://feijianghan.com/sitemap.xml']
 
 sitemap = ET.parse(site / 'sitemap.xml')
 urls = [e.text for e in sitemap.iter() if e.tag.endswith('}loc')]
 assert all(u.startswith('https://feijianghan.com/') for u in urls), urls
-assert 'https://feijianghan.com/writing/' in urls
+assert 'https://feijianghan.com/writing/' not in urls
 for path in paths:
     assert 'https://feijianghan.com/' + path in urls, ('not in sitemap', path)
 feed = ET.parse(site / 'writing-feed.xml')
 assert len(feed.findall('.//item')) == 5
-assert 'https://feijianghan.com/writing/' in (site / 'llms.txt').read_text()
-print(f'Discovery verified: 10 pages with unique canonicals and valid JSON-LD; 7 resources with correctly matched discussions; {total} Chinese notes; 9 static reading sessions; HTTPS sitemap, robots, directory, and feed.')
+assert 'https://feijianghan.com/#resources' in (site / 'llms.txt').read_text()
+assert 'https://feijianghan.com/writing/' not in (site / 'llms.txt').read_text()
+assert '/#resources' in (site / 'writing/index.html').read_text(), 'missing /writing/ redirect'
+print(f'Discovery verified: {len(paths)} pages with unique canonicals and valid JSON-LD; {resource_count} resources with correctly matched discussions; {total} Chinese notes; 9 static reading sessions; HTTPS sitemap, robots, directory, and feed.')

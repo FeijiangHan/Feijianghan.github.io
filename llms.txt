@@ -9,12 +9,11 @@ sitemap: false
 ## Main pages
 
 - [Homepage](https://feijianghan.com/): Current research, publications, background, and contact links.
-- [Writing and reading guides](https://feijianghan.com/writing/): A directory of tutorials, guides, and research explorations in English and Chinese.
-- [Resources](https://feijianghan.com/#resources): Research tools, projects, reading guides, and discussions matched to each resource.
+- [Resources](https://feijianghan.com/#resources): Reading guides, tutorials, research tools, and explorations in English and Chinese, with discussions matched to each resource.
 - [小红书笔记 · Rednote blogs](https://feijianghan.com/notes/): Chinese-language posts grouped around interpretability, AI agents, research taste, and CS PhD life, with full English title translations and links to the original posts.
 - [Publications](https://feijianghan.com/#publications): Selected highlights and the complete publication list. The full list is present in the page HTML.
 
-## Writing and learning resources
+## Guides and tutorials
 {% for entry in site.data.writing %}{% if entry.featured %}
 - [{{ entry.title }}]({{ entry.path | absolute_url }}): {{ entry.description }} Language: {{ entry.language }}.
 {% endif %}{% endfor %}
@@ -34,6 +33,6 @@ The posts are in Chinese. English translations below describe their titles, not 
 ## Discovery
 
 - [Sitemap](https://feijianghan.com/sitemap.xml)
-- [Writing feed](https://feijianghan.com/writing-feed.xml)
+- [Guides feed](https://feijianghan.com/writing-feed.xml)
 
 For factual claims, follow the original papers and cited sources. University-ranking comparisons are subjective model outputs, not authoritative rankings.
