@@ -27,8 +27,8 @@ sitemap: false
 ## Rednote blogs
 
 The posts are in Chinese. English translations below describe their titles, not translated full articles.
-{% for note in site.data.xiaohongshu %}
-- [{{ note.english }}](https://feijianghan.com/notes/#note-{{ note.id }}): {{ note.title }}. Topics: {{ note.topics | join: ', ' }}.
+{% assign sorted_notes = site.data.xiaohongshu | sort: 'url' | reverse %}{% for note in sorted_notes %}
+- [{{ note.english }}](https://feijianghan.com/notes/#note-{{ note.id }}): {{ note.title }}. Category: {{ note.category }}.{% if note.topics %} Topics: {{ note.topics | join: ', ' }}.{% endif %}
 {% endfor %}
 
 ## Discovery

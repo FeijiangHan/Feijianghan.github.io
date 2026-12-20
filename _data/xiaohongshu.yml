@@ -1,3 +1,15 @@
+# Rednote blogs. Entries may go in any order: pages sort them newest-first by the
+# post ID in the URL, so the URL must be a .../discovery/item/<24-hex-id> share link.
+# Required: id (unique slug), title, english, category, url.
+# category must be a `name` in xiaohongshu-categories.yml (add new categories there).
+# Optional: description (shown on /notes/), topic, topics (keywords for SEO and llms.txt).
+#
+# - id: my-new-note
+#   title: 中文标题
+#   english: English translation of the title.
+#   category: Interpretability
+#   url: https://www.xiaohongshu.com/discovery/item/...
+
 - id: interp-beyond-trained
   title: 大模型可解释性不应该只研究训练好的模型！
   english: LLM interpretability shouldn't only study already-trained models.
@@ -31,6 +43,17 @@
   - LLM interpretability
   - DeepMind
   - Anthropic
+- id: platonic-representation
+  title: 柏拉图表征假说最近好火！大模型&世界模型
+  english: 'The Platonic Representation Hypothesis is trending: LLMs and world models.'
+  category: Interpretability
+  url: https://www.xiaohongshu.com/discovery/item/6b0f2cca0000000034009d84?source=webshare&xhsshare=pc_web&xsec_token=ABwKCGnyHegmmipjhvSPNB1jgdl1ILw_Bw-XqAPsmOKGQ=&xsec_source=pc_share
+  topic: Platonic Representation Hypothesis
+  description: The Platonic Representation Hypothesis and what converging representations may mean for LLMs and world models.
+  topics:
+  - Platonic Representation Hypothesis
+  - representation convergence
+  - world models
 - id: google-phd-intern
   title: 博一Google PhD Intern申请历险记（面经）
   english: 'Applying for a Google PhD internship as a first-year PhD student: interview notes.'
@@ -42,6 +65,39 @@
   - Google internship
   - PhD internship
   - interview notes
+- id: months-circle
+  title: 讨论本质：为什么LLM会把12个月排成一个圆？
+  english: 'Getting to the essence: why do LLMs arrange the 12 months in a circle?'
+  category: Interpretability
+  url: https://www.xiaohongshu.com/discovery/item/6b0066ba000000002b0114f9?source=webshare&xhsshare=pc_web&xsec_token=AB8gqGt-SEnXegvZG65cC7cqoc9-ysv-lHsav_1FAwVE0=&xsec_source=pc_share
+  topic: Circular Feature Geometry
+  description: Why language models represent cyclic concepts such as months on a circle, and what that geometry reveals about learned features.
+  topics:
+  - feature geometry
+  - circular representations
+  - mechanistic interpretability
+- id: interp-future-paper
+  title: 一篇可能改变LLMs可解释性未来研究的文章
+  english: A paper that may change the future of LLM interpretability research.
+  category: Interpretability
+  url: https://www.xiaohongshu.com/discovery/item/6ad143c1000000001802a4ea?source=webshare&xhsshare=pc_web&xsec_token=AB8XmI3MsdQ_LhB7i9JsCaHUCS5lvre4bb4ePi9Fd2nz0=&xsec_source=pc_share
+  topic: Future of Interpretability
+  description: A discussion of a paper that could reshape the direction of LLM interpretability research.
+  topics:
+  - LLM interpretability
+  - research directions
+  - paper discussion
+- id: rl-weight-prediction
+  title: RL训100轮，就能直接预测训500轮后的权重
+  english: Train RL for 100 steps, and you can directly predict the weights after 500.
+  category: Interpretability
+  url: https://www.xiaohongshu.com/discovery/item/6acfc4d80000000018016da8?source=webshare&xhsshare=pc_web&xsec_token=AB302lGl3aw3cwFjkoyxB_ovEzTkhlshaETapwZJorz1k=&xsec_source=pc_share
+  topic: RL Training Dynamics
+  description: How early reinforcement-learning weight updates can predict later training checkpoints, and what this says about training dynamics.
+  topics:
+  - reinforcement learning
+  - training dynamics
+  - weight prediction
 - id: related-work-ai-review
   title: 只改论文 related work，就能让 AI 从弱拒到接收
   english: Changing only a paper’s related work can shift an AI review from weak reject to accept.
@@ -64,6 +120,17 @@
   - LLM agents
   - agent design
   - agent architecture
+- id: interp-reading-list
+  title: 系统学习LLMs可解释性的必读论文（精筛）
+  english: A curated must-read paper list for systematically learning LLM interpretability.
+  category: Interpretability
+  url: https://www.xiaohongshu.com/discovery/item/6aa09517000000002602063a?source=webshare&xhsshare=pc_web&xsec_token=ABhXmRbpmghwEBnyel49ux2EqFSnYp6LwHmbyAI2WCLEs=&xsec_source=pc_share
+  topic: Interpretability Reading List
+  description: A carefully selected list of essential papers for learning LLM interpretability systematically.
+  topics:
+  - LLM interpretability
+  - reading list
+  - mechanistic interpretability
 - id: interpretability
   title: LLMs 可解释性还有没有继续研究的必要？
   english: Is LLM interpretability still worth researching?
@@ -86,6 +153,17 @@
   - research taste
   - research impact
   - paper reading
+- id: paperforge
+  title: 用 AI 读论文两年半，我认为最好用的 prompt
+  english: After two and a half years of reading papers with AI, this is the prompt I find most useful.
+  category: Research Taste & Practice
+  url: https://www.xiaohongshu.com/discovery/item/6a300c2e00000000060363b6?source=webshare&xhsshare=pc_web&xsec_token=ABYfMQEP9MGgfWyKvWBWs6xNvvKB4S0bZZnSZV1z99gBc=&xsec_source=pc_share
+  topic: PaperForge
+  description: AI-assisted paper reading and a prompt for understanding research papers, connected to the PaperForge resource.
+  topics:
+  - AI paper reading
+  - paper-reading prompt
+  - PaperForge
 - id: phd-admissions-2026
   title: 基于 60 个 offer 分析 2026 Fall CS PhD 申请难度
   english: How competitive were Fall 2026 CS PhD admissions? An analysis of 60 offers.
@@ -108,28 +186,6 @@
   - UPenn CIS
   - data science master’s
   - master’s research
-- id: scaling-training
-  title: Prompt 论文已死，拥抱 Scaling Training
-  english: 'Prompt papers are dead: embrace scaling and training.'
-  category: Research Taste & Practice
-  url: https://www.xiaohongshu.com/discovery/item/68e942a9000000000402adf7?source=webshare&xhsshare=pc_web&xsec_token=ABgYpv2zT6p1dI_cldWRAyAx2UhGjV0MFCC1ugo6xZyWo=&xsec_source=pc_share
-  topic: Research Directions
-  description: A research-direction reflection on prompting papers, scaling, and model training.
-  topics:
-  - prompting research
-  - scaling
-  - model training
-- id: paperforge
-  title: 用 AI 读论文两年半，我认为最好用的 prompt
-  english: After two and a half years of reading papers with AI, this is the prompt I find most useful.
-  category: Research Taste & Practice
-  url: https://www.xiaohongshu.com/discovery/item/6a300c2e00000000060363b6?source=webshare&xhsshare=pc_web&xsec_token=ABYfMQEP9MGgfWyKvWBWs6xNvvKB4S0bZZnSZV1z99gBc=&xsec_source=pc_share
-  topic: PaperForge
-  description: AI-assisted paper reading and a prompt for understanding research papers, connected to the PaperForge resource.
-  topics:
-  - AI paper reading
-  - paper-reading prompt
-  - PaperForge
 - id: best-paper-taste
   title: 如何提高 research taste 的一些思考 — AI 方向
   english: Some thoughts on developing research taste in AI.
@@ -141,3 +197,14 @@
   - research taste
   - best papers
   - AI research
+- id: scaling-training
+  title: Prompt 论文已死，拥抱 Scaling Training
+  english: 'Prompt papers are dead: embrace scaling and training.'
+  category: Research Taste & Practice
+  url: https://www.xiaohongshu.com/discovery/item/68e942a9000000000402adf7?source=webshare&xhsshare=pc_web&xsec_token=ABgYpv2zT6p1dI_cldWRAyAx2UhGjV0MFCC1ugo6xZyWo=&xsec_source=pc_share
+  topic: Research Directions
+  description: A research-direction reflection on prompting papers, scaling, and model training.
+  topics:
+  - prompting research
+  - scaling
+  - model training

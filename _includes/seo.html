@@ -75,10 +75,11 @@
     {
       "@type": "ItemList",
       "@id": "https://feijianghan.com/notes/#catalog",
-      "name": "小红书笔记 · Rednote blogs by Feijiang Han",
+      "name": "Rednote blogs by Feijiang Han",
       "inLanguage": "zh-CN",
       "itemListElement": [
-      {% for note in site.data.xiaohongshu %}
+      {% assign sorted_notes = site.data.xiaohongshu | sort: 'url' | reverse %}
+      {% for note in sorted_notes %}
         {
           "@type": "ListItem", "position": {{ forloop.index }},
           "name": {{ note.title | append: ' · ' | append: note.english | jsonify }},
@@ -90,7 +91,7 @@
             "alternateName": {{ note.english | jsonify }},
             "url": {{ note.url | jsonify }},
             "inLanguage": "zh-CN",
-            {% if page.url == '/notes/' %}"description": {{ note.description | jsonify }}, "keywords": {{ note.topics | join: ', ' | jsonify }},{% endif %}
+            {% if page.url == '/notes/' %}{% if note.description %}"description": {{ note.description | jsonify }}, {% endif %}{% if note.topics %}"keywords": {{ note.topics | join: ', ' | jsonify }},{% endif %}{% endif %}
             "author": {"@id": "https://feijianghan.com/#person", "@type": "Person", "name": "Feijiang Han"}
           }
         }{% unless forloop.last %},{% endunless %}

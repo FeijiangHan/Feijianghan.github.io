@@ -1,9 +1,10 @@
 {% assign heading_tag = include.heading | default: 'h3' %}
+{% assign sorted_notes = site.data.xiaohongshu | sort: 'url' | reverse %}
 {% for cat in site.data.xiaohongshu-categories %}
 <div class="note-group" data-note-category="{{ cat.name | escape }}"{% if include.anchors %} id="{{ cat.anchor }}"{% endif %}>
   <{{ heading_tag }}>{{ cat.name | escape }}</{{ heading_tag }}>
   <ul class="chinese-notes-list{% if include.detailed %} chinese-notes-full{% endif %}">
-  {% for note in site.data.xiaohongshu %}{% if note.category == cat.name %}
+  {% for note in sorted_notes %}{% if note.category == cat.name %}
     {% include chinese-note.html note=note order=forloop.index0 detailed=include.detailed %}
   {% endif %}{% endfor %}
   </ul>
