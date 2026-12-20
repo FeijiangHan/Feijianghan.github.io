@@ -14,18 +14,14 @@ I am a first-year CS Ph.D. student at the University of Maryland <img src="/imag
 
 **Goal:** Build mechanism-guided AI systems that can understand the world, improve themselves, and still remain understandable and controllable to humans. 
 
-**Research Topics:** {LLMs, Mechanistic Interpretability, Agents}
-
-**Research Questions:**
-- **Model level:** How can we understand models more accurately, including how knowledge is stored, how training dynamics shape representations, how fine-tuning changes behavior, and how attention, circuits, and other internal structures interact? Can these insights serve as first principles for designing better AI systems, from training to collaboration to self-evolution?
-- **Agent level:** Can agents identify which of their internal representations, skills, and strategies are useful, then use that understanding to decide what to reinforce, combine, modify, or discard?
+**Research:** {LLMs, Mechanistic Interpretability, Agents}
 
 My past work spans three complementary directions:
 
 <div style="display: flex; gap: 2em; align-items: flex-start; margin: 2em 0; flex-wrap: wrap;">
   <div style="flex: 1; min-width: min(300px, 100%); max-width: 500px;">
     <img src="/images/research-pipeline.webp" alt="Research directions: Actionable MI, Model Adaptation, and Agent RSI & Interpretability" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 1px 5px rgba(0,0,0,0.06);" width="1024" height="1024" decoding="async">
-    <p style="margin-top: 0.5em; color: #666; font-size: 0.9em; font-style: italic; text-align: center;">If I become a PI in the future, I will found the Effective Efficient Explainable (E<sup>3</sup>) Lab.</p>
+    <p style="margin-top: 0.5em; color: #666; font-size: 0.9em; font-style: italic; text-align: center;">If I become a PI in the future, I will found the Effective Efficient Explainable (E<sup>3</sup>) AI Lab.</p>
   </div>
   <div style="flex: 1; min-width: min(300px, 100%);">
     <ul style="list-style: none; padding-left: 0; margin: 0;">
