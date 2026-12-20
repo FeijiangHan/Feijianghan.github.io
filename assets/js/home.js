@@ -59,6 +59,71 @@
     controls.hidden = false;
   }
 
+  const noteControls = document.querySelector('[data-notes-controls]');
+  const noteBoard = document.querySelector('[data-notes-board]');
+  if (noteControls && noteBoard) {
+    const groups = [...noteBoard.querySelectorAll('.note-group')];
+    const notes = [...noteBoard.querySelectorAll('.chinese-note')];
+    const recentList = noteBoard.querySelector('[data-notes-recent]');
+    const status = noteControls.querySelector('[data-note-status]');
+    const sorts = [...noteControls.querySelectorAll('[data-note-sort]')];
+    const filters = [...noteControls.querySelectorAll('[data-note-filter]')];
+    const categoryOf = id => groups.find(group => group.id === id)?.dataset.noteCategory;
+    let category = 'all';
+    if (location.hash) {
+      try { category = categoryOf(decodeURIComponent(location.hash.slice(1))) || 'all'; }
+      catch (_) { category = 'all'; }
+    }
+    let sort = 'category';
+
+    const apply = () => {
+      const match = note => category === 'all' || note.dataset.category === category;
+      const visible = notes.filter(match);
+      notes.forEach(note => { note.hidden = !match(note); });
+      if (sort === 'recent') {
+        groups.forEach(group => { group.hidden = true; });
+        recentList.hidden = false;
+        visible
+          .sort((a, b) => Number(a.dataset.order) - Number(b.dataset.order))
+          .forEach(note => recentList.appendChild(note));
+      } else {
+        recentList.hidden = true;
+        groups.forEach(group => {
+          const items = notes.filter(note => note.dataset.category === group.dataset.noteCategory);
+          items
+            .sort((a, b) => Number(a.dataset.order) - Number(b.dataset.order))
+            .forEach(note => group.querySelector('ul').appendChild(note));
+          group.hidden = !items.some(match);
+        });
+      }
+      sorts.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.noteSort === sort)));
+      filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.noteFilter === category)));
+      const scope = category === 'all' ? '' : ` in ${category}`;
+      status.textContent = `${visible.length} ${visible.length === 1 ? 'note' : 'notes'}${scope}`;
+      noteBoard.scrollTop = 0;
+      noteBoard.dispatchEvent(new Event('scroll'));
+    };
+
+    sorts.forEach(button => button.addEventListener('click', () => { sort = button.dataset.noteSort; apply(); }));
+    filters.forEach(button => button.addEventListener('click', () => {
+      category = button.dataset.noteFilter;
+      if (category !== 'all') sort = 'category';
+      apply();
+    }));
+    window.addEventListener('hashchange', () => {
+      if (!location.hash) return;
+      let next;
+      try { next = categoryOf(decodeURIComponent(location.hash.slice(1))); }
+      catch (_) { return; }
+      if (!next) return;
+      category = next;
+      sort = 'category';
+      apply();
+    });
+    apply();
+    noteControls.hidden = false;
+  }
+
   const sayButton = document.getElementById('name-say-btn');
   const audio = document.getElementById('name-say-audio');
   const audioStatus = document.getElementById('name-say-status');

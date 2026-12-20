@@ -105,7 +105,7 @@ In the near term, I care most about making interpretability actionable. A good e
 <details>
 <summary><strong>My current views</strong></summary>
 <div><div style="margin: .8em 0 1.2em; padding: 1em 1.4em; background: #f8f9fb; border-left: 3px solid #d1d5db; border-radius: 6px; color: #4b5563; font-size: 0.95em; line-height: 1.7;">
-My current interest leans toward scientific understanding with LLMs: processing hundred-page papers, conducting deep research, parsing PDF documents, verifying scientific claims, and building AI scientists and reviewers. I do not think LLMs are always the elegant solution for any application. Traditional deep learning models already handle many of tasks reasonably well. I prefer to focus on problems where prior methods were nearly unworkable and where LLMs can genuinely move the needle from failing to competitive or strong.
+My current interest leans toward scientific understanding with LLMs: processing millions-page papers, conducting deep research, parsing PDF documents, verifying scientific claims, and building AI scientists and reviewers. I do not think LLMs are always the elegant solution for any application. Traditional deep learning models already handle many of tasks reasonably well. I prefer to focus on problems where prior methods were nearly unworkable and where LLMs can genuinely move the needle from failing to competitive or strong.
 </div></div>
 </details>
 

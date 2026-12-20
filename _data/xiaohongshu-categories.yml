@@ -1,0 +1,12 @@
+- name: Interpretability
+  anchor: interpretability
+  label: Interpretability
+- name: Agents
+  anchor: agents
+  label: Agents
+- name: Research Taste & Practice
+  anchor: research-taste
+  label: Research Taste
+- name: PhD & Research Life
+  anchor: phd-life
+  label: PhD Life

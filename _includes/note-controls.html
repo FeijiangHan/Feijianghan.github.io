@@ -1,0 +1,13 @@
+<div class="note-controls" data-notes-controls hidden>
+  <div class="publication-views" role="group" aria-label="Sort Rednote blogs">
+    <button type="button" class="pv-btn" data-note-sort="category" aria-pressed="true">By category</button>
+    <button type="button" class="pv-btn" data-note-sort="recent" aria-pressed="false">Newest</button>
+  </div>
+  <div class="pub-filter" role="group" aria-label="Filter Rednote blogs by category">
+    <button type="button" class="pf-btn" data-note-filter="all" aria-pressed="true">All</button>
+    {% for cat in site.data.xiaohongshu-categories %}
+    <button type="button" class="pf-btn" data-note-filter="{{ cat.name | escape }}">{{ cat.label | escape }}</button>
+    {% endfor %}
+  </div>
+  <p class="publication-status" data-note-status aria-live="polite" aria-atomic="true"></p>
+</div>

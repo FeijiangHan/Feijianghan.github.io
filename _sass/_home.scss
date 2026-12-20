@@ -144,6 +144,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .news-scroll:focus
   .scroll-panel .resources-scroll, .scroll-panel .chinese-notes-scroll { padding: .8em; }
 }
 .resources-scroll > h3:first-child { margin-top: 0; }
+.note-controls { margin: 1em 0 1.3em; }
+.note-group > h2, .note-group > h3 { margin-top: 0; }
+.note-group > h2 { margin-bottom: .55em; }
+.chinese-notes-scroll > .note-group > h3 { margin-bottom: .35em; }
+.chinese-notes-scroll > .note-group:not([hidden]) ~ .note-group:not([hidden]) { margin-top: 1.35em; }
 .resource-list .resource-item { margin-bottom: 1.25em; padding-bottom: 1em; border-bottom: 1px solid #edf0f4; }
 .resource-list .resource-item:last-child { border-bottom: 0; }
 .page__content .resource-title { margin: 0 0 .35em; font-size: 1.03em; line-height: 1.5; }

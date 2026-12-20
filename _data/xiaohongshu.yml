@@ -1,7 +1,51 @@
+- id: interp-beyond-trained
+  title: 大模型可解释性不应该只研究训练好的模型！
+  english: LLM interpretability shouldn't only study already-trained models.
+  category: Interpretability
+  url: https://www.xiaohongshu.com/discovery/item/6b220343000000002a01190f?source=webshare&xhsshare=pc_web&xsec_token=ABlbeHoFoJXRC19Hbk_YAFcOWMgkfg0PchioQB5qPm8aA=&xsec_source=pc_share
+  topic: Interpretability Beyond Trained Models
+  description: Why interpretability should look at training and model development, not only at models after they are trained.
+  topics:
+  - LLM interpretability
+  - training dynamics
+  - mechanistic interpretability
+- id: phd-committee-view
+  title: 从Committee视角看美国CS PhD申请（信息差）
+  english: A committee-side look at U.S. CS PhD admissions, and the information gap.
+  category: PhD & Research Life
+  url: https://www.xiaohongshu.com/discovery/item/6b1da06800000000290133dd?source=webshare&xhsshare=pc_web&xsec_token=ABwDu4g5WMYxKLHuAWeaxaABKdfrjjBz_VqTpczCUEXUQ=&xsec_source=pc_share
+  topic: PhD Admissions (Committee View)
+  description: U.S. computer science PhD admissions from a committee perspective, including information applicants often miss.
+  topics:
+  - CS PhD admissions
+  - admissions committee
+  - information gap
+- id: dm-anthropic-interp
+  title: Deepmind和Anthropic都放弃了旧可解释性
+  english: DeepMind and Anthropic have both moved on from old-style interpretability.
+  category: Interpretability
+  url: https://www.xiaohongshu.com/discovery/item/6b130295000000002a005eb1?source=webshare&xhsshare=pc_web&xsec_token=ABi7ypw3iXujkkMrc62hAEDcHHQ1lPk4adAYr926UXK3U=&xsec_source=pc_share
+  topic: Interpretability Shift
+  description: A note on DeepMind and Anthropic stepping away from older interpretability approaches.
+  topics:
+  - LLM interpretability
+  - DeepMind
+  - Anthropic
+- id: google-phd-intern
+  title: 博一Google PhD Intern申请历险记（面经）
+  english: 'Applying for a Google PhD internship as a first-year PhD student: interview notes.'
+  category: PhD & Research Life
+  url: https://www.xiaohongshu.com/discovery/item/6b01bd4e000000002c00d775?source=webshare&xhsshare=pc_web&xsec_token=ABoAZoE_OMPcKT_1zmQaEUhOAoUxzUJyKDm5YHljVEACs=&xsec_source=pc_share
+  topic: Google PhD Internship
+  description: First-hand notes on applying for a Google PhD internship as a first-year CS PhD student, including interview experience.
+  topics:
+  - Google internship
+  - PhD internship
+  - interview notes
 - id: related-work-ai-review
   title: 只改论文 related work，就能让 AI 从弱拒到接收
   english: Changing only a paper’s related work can shift an AI review from weak reject to accept.
-  category: AI & Agents
+  category: Research Taste & Practice
   url: https://www.xiaohongshu.com/discovery/item/6ac26805000000001a031356?source=webshare&xhsshare=pc_web&xsec_token=ABcynph-T1aoK3FO41QQSljlUBlxNPgPKIDvnxMus3k5o=&xsec_source=pc_share
   topic: Related Work & AI Reviewing
   description: AI-assisted peer review, related-work sections, and sensitivity to how prior research is presented.
@@ -12,7 +56,7 @@
 - id: agent-design
   title: Agent 的设计是不是被 LLMs 限制了？
   english: Is agent design constrained by large language models?
-  category: AI & Agents
+  category: Agents
   url: https://www.xiaohongshu.com/discovery/item/6ab96013000000001b01c8eb?source=webshare&xhsshare=pc_web&xsec_token=ABmzC3Yhx8AP4lbfJ5VoZs7lhn1nG7xo1OGnvvnPak6lE=&xsec_source=pc_share
   topic: Agent Design
   description: How current LLM capabilities and constraints may shape the design of AI agents.
@@ -23,7 +67,7 @@
 - id: interpretability
   title: LLMs 可解释性还有没有继续研究的必要？
   english: Is LLM interpretability still worth researching?
-  category: AI & Agents
+  category: Interpretability
   url: https://www.xiaohongshu.com/discovery/item/6a7306710000000033013eac?source=webshare&xhsshare=pc_web&xsec_token=ABXIrjot_odU67Rcc3u4b4nBhoQMA8dopSf_jE2WnSryg=&xsec_source=pc_share
   topic: Interpretability
   description: The motivation for studying LLM interpretability and whether the field still has worthwhile research questions.
