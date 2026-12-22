@@ -13,6 +13,7 @@
 - label: Xiaohongshu
   icon: xiaohongshu
   url: https://www.xiaohongshu.com/user/profile/5f96bb470000000001009db4
-- label: Google Scholar
-  icon: scholar
-  url: https://scholar.google.com.hk/citations?user=PEJ5x3EAAAAJ
+# Temporarily hidden; uncomment to restore.
+# - label: Google Scholar
+#   icon: scholar
+#   url: https://scholar.google.com.hk/citations?user=PEJ5x3EAAAAJ

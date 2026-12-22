@@ -135,36 +135,6 @@ Large Language Models (LLMs) often fail on complex reasoning tasks due to flawed
 
 <h3 class="interest-heading" data-interest="2">Research Interest 2: Model Adaptation</h3>
 
-<div class="paper-box" data-paper-id="webshell-detection" data-interest="2" data-highlight="{% if site.data.publication-highlights contains 'webshell-detection' %}true{% else %}false{% endif %}"> 
-
-<div class='paper-box-image'>
-<div>
-<div class="badge">COLM 2025</div>
-<a href="https://arxiv.org/abs/2504.13811v3" target="_blank"><img src="/images/webshell_detection.webp" alt="WebShell Detection Framework" class="paper-image-hover" width="900" height="550" decoding="async" loading="lazy"></a>
-</div>
-</div>
-
-<div class='paper-box-text' markdown="1">
-
-<h4 class="paper-title"><a href="https://arxiv.org/abs/2504.13811v3">Can LLMs handle WebShell detection? Overcoming Detection Challenges with Behavioral Function-Aware Framework</a></h4>
-
-**Feijiang Han**, Jiaming Zhang, Chuyi Deng, Jianheng Tang, Yunhuai Liu
-
-[**Paper**](https://arxiv.org/abs/2504.13811v3) \| [**Code**](https://github.com/FeijiangHan/LLM-for-Webshell-Detection) \| [**Blog**](https://www.alphaxiv.org/abs/2504.13811v3) \| [**Poster**](/papers/LLM_Webshell_Poster.pdf){:target="_blank"}
-
-**TL;DR.** WebShell detection is hard for LLMs because a server-side script can span millions of tokens while the truly malicious logic is often just a tiny, obfuscated fragment—so naïvely feeding the whole file dilutes the signal and breaks context limits. We provide the first comprehensive evaluation of LLMs for WebShell detection and introduce BFAD, a behavior-driven, function-aware pipeline that helps LLMs focus on the most indicative code, yielding a +13.82% average F1 improvement and pushing both large and small LLMs toward (or beyond) prior SOTA.
-
-
-<details class="paper-details">
-<summary>Abstract</summary>
-<div class="paper-abstract" id="webshell_detection_abstract">
-WebShell attacks, where malicious scripts are injected into web servers, pose a significant cybersecurity threat. Traditional machine learning and deep learning methods are often hampered by challenges such as the need for extensive training data, catastrophic forgetting, and poor generalization. Recently, Large Language Models (LLMs) have emerged as a powerful alternative for code-related tasks, but their potential in WebShell detection remains underexplored. In this paper, we make two major contributions: (1) a comprehensive evaluation of seven LLMs, including GPT-4, LLaMA 3.1 70B, and Qwen 2.5 variants, benchmarked against traditional sequence- and graph-based methods using a dataset of 26.59K PHP scripts, and (2) the Behavioral Function-Aware Detection (BFAD) framework, designed to address the specific challenges of applying LLMs to this domain. Our framework integrates three components: a Critical Function Filter that isolates malicious PHP function calls, a Context-Aware Code Extraction strategy that captures the most behaviorally indicative code segments, and Weighted Behavioral Function Profiling (WBFP) that enhances in-context learning by prioritizing the most relevant demonstrations based on discriminative function-level profiles. Our results show that, stemming from their distinct analytical strategies, larger LLMs achieve near-perfect precision but lower recall, while smaller models exhibit the opposite trade-off. However, all baseline models lag behind previous State-Of-The-Art (SOTA) methods. With the application of BFAD, the performance of all LLMs improves significantly, yielding an average F1 score increase of 13.82%. Notably, larger models like GPT-4, LLaMA-3.1-70B, and Qwen-2.5-Coder-14B now outperform SOTA benchmarks, while smaller models such as Qwen-2.5-Coder-3B achieve performance competitive with traditional methods. This work is the first to explore the feasibility and limitations of LLMs for WebShell detection and provides solutions to address the challenges in this task.
-</div>
-</details>
-
-</div>
-</div>
-
 <div class="paper-box" data-paper-id="latex2layout" data-interest="2" data-highlight="{% if site.data.publication-highlights contains 'latex2layout' %}true{% else %}false{% endif %}"><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><a href="https://ojs.aaai.org/index.php/AAAI/article/view/40349" target="_blank"><img src="/images/latex2layout.webp" alt="LaTeX2Layout Pipeline" class="paper-image-hover" width="900" height="709" decoding="async" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -183,6 +153,38 @@ WebShell attacks, where malicious scripts are injected into web servers, pose a 
 General-purpose Vision-Language Models (VLMs) are increasingly integral to modern AI systems for document understanding, yet their ability to perform fine-grained layout analysis remains severely underdeveloped. Overcoming this limitation requires large-scale, high-fidelity training datasets. However, current annotation methods that rely on parsing rendered PDFs are costly, error-prone, and difficult to scale. We propose a different paradigm: extracting ground-truth layout directly from the LaTeX compilation process rather than the final PDF. We present LaTeX2Layout, a generalizable procedural pipeline that recovers pixel-accurate bounding boxes and reading order from compiler traces. This enables the generation of a 140K-page dataset, including 120K programmatically generated synthetic variants that more than double the layout diversity of real-world data. Using this dataset, we fine-tune an efficient 3B-parameter VLM with an easy-to-hard curriculum that accelerates convergence. Our model achieves Kendall's tau=0.95 for reading order and mAP@50=0.91 for element grounding, delivering nearly 200% relative improvement over strong zero-shot baselines such as GPT-4o and Claude-3.7.
 </div>
 </details>
+</div>
+</div>
+
+<div class="paper-box" data-paper-id="webshell-detection" data-interest="2" data-highlight="{% if site.data.publication-highlights contains 'webshell-detection' %}true{% else %}false{% endif %}"> 
+
+<div class='paper-box-image'>
+<div>
+<div class="badge">COLM 2025</div>
+<a href="https://arxiv.org/abs/2504.13811v3" target="_blank"><img src="/images/webshell_detection.webp" alt="WebShell Detection Framework" class="paper-image-hover" width="900" height="550" decoding="async" loading="lazy"></a>
+</div>
+</div>
+
+<div class='paper-box-text' markdown="1">
+
+<h4 class="paper-title"><a href="https://arxiv.org/abs/2504.13811v3">Can LLMs handle WebShell detection? Overcoming Detection Challenges with Behavioral Function-Aware Framework</a></h4>
+
+**Feijiang Han**, Jiaming Zhang, Chuyi Deng, Jianheng Tang, Yunhuai Liu
+
+[**Paper**](https://arxiv.org/abs/2504.13811v3) \| [**Code**](https://github.com/FeijiangHan/LLM-for-Webshell-Detection) \| [**Blog**](https://www.alphaxiv.org/abs/2504.13811v3) \| [**Poster**](/papers/LLM_Webshell_Poster.pdf){:target="_blank"}
+
+**Note.** This project is no longer maintained, and I am no longer working in this direction. I believe today's frontier models, such as GPT Astra, can already detect the outdated WebShells studied here. WebShell detection is not fully solved however, and new variants may keep getting harder to catch, but it is no longer the pressing problem. Frontier LLMs now pose much larger security threats, possibly even breaking through cryptographic defenses.
+
+**TL;DR.** WebShell detection is hard for LLMs because a server-side script can span millions of tokens while the truly malicious logic is often just a tiny, obfuscated fragment—so naïvely feeding the whole file dilutes the signal and breaks context limits. We provide the first comprehensive evaluation of LLMs for WebShell detection and introduce BFAD, a behavior-driven, function-aware pipeline that helps LLMs focus on the most indicative code, yielding a +13.82% average F1 improvement and pushing both large and small LLMs toward (or beyond) prior SOTA.
+
+
+<details class="paper-details">
+<summary>Abstract</summary>
+<div class="paper-abstract" id="webshell_detection_abstract">
+WebShell attacks, where malicious scripts are injected into web servers, pose a significant cybersecurity threat. Traditional machine learning and deep learning methods are often hampered by challenges such as the need for extensive training data, catastrophic forgetting, and poor generalization. Recently, Large Language Models (LLMs) have emerged as a powerful alternative for code-related tasks, but their potential in WebShell detection remains underexplored. In this paper, we make two major contributions: (1) a comprehensive evaluation of seven LLMs, including GPT-4, LLaMA 3.1 70B, and Qwen 2.5 variants, benchmarked against traditional sequence- and graph-based methods using a dataset of 26.59K PHP scripts, and (2) the Behavioral Function-Aware Detection (BFAD) framework, designed to address the specific challenges of applying LLMs to this domain. Our framework integrates three components: a Critical Function Filter that isolates malicious PHP function calls, a Context-Aware Code Extraction strategy that captures the most behaviorally indicative code segments, and Weighted Behavioral Function Profiling (WBFP) that enhances in-context learning by prioritizing the most relevant demonstrations based on discriminative function-level profiles. Our results show that, stemming from their distinct analytical strategies, larger LLMs achieve near-perfect precision but lower recall, while smaller models exhibit the opposite trade-off. However, all baseline models lag behind previous State-Of-The-Art (SOTA) methods. With the application of BFAD, the performance of all LLMs improves significantly, yielding an average F1 score increase of 13.82%. Notably, larger models like GPT-4, LLaMA-3.1-70B, and Qwen-2.5-Coder-14B now outperform SOTA benchmarks, while smaller models such as Qwen-2.5-Coder-3B achieve performance competitive with traditional methods. This work is the first to explore the feasibility and limitations of LLMs for WebShell detection and provides solutions to address the challenges in this task.
+</div>
+</details>
+
 </div>
 </div>
 
