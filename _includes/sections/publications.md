@@ -324,6 +324,5 @@ The field of intelligent multimedia systems, which rely heavily on multimodal mo
 </div>
 </details>
 </div>
-</div>
+</div
 
-</div>
