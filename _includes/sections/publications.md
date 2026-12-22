@@ -305,7 +305,7 @@ The five tracks cover instruction following, tool-use decisions, reasoning accur
 </div>
 
 
-<h3 class="interest-heading" data-interest="3">Earlier Work: Crowdsourcing, Federated & Continual Learning, HCI</h3>
+<h3 class="interest-heading" data-interest="3">Earlier Work</h3>
 
 <div class="paper-box" data-paper-id="cql-mab" data-interest="3" data-highlight="{% if site.data.publication-highlights contains 'cql-mab' %}true{% else %}false{% endif %}"><div class='paper-box-image'><div><div class="badge">Information Sciences 2023</div><a href="https://www.sciencedirect.com/science/article/abs/pii/S0020025523010290" target="_blank"><img src="/images/cqlmab.webp" alt="CQL-MAB Overview" class="paper-image-hover" width="900" height="601" decoding="async" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
@@ -325,32 +325,5 @@ The field of intelligent multimedia systems, which rely heavily on multimodal mo
 </details>
 </div>
 </div>
-
-
-<div id="earlier-work-list" data-interest="3" markdown="1">
-
-- ``UBICOMP 2025`` [CALM: A Ubiquitous Crowdsourced Analytic Learning Mechanism for Continual Service Construction with Data Privacy Preservation](https://dl.acm.org/doi/abs/10.1145/3729473)  
-Kejia Fan, Yuwei Huang, Jiayi He, **Feijiang Han**, Jianheng Tang, et al.
-
-- ``arXiv 2025`` [APFL: Analytic Personalized Federated Learning via Dual-Stream Least Squares](https://arxiv.org/abs/2508.10732)  
-Kejia Fan, Jianheng Tang, Zixuan Yang, **Feijiang Han**, Jiayi Li, et al.
-
-- ``arXiv 2025`` [ACU: Analytic Continual Unlearning for Efficient and Exact Forgetting with Privacy Preservation](https://arxiv.org/abs/2505.12239)  
-Jianheng Tang, Haotian Zhuang, Dongxiao Fang, Jiayi Li, **Feijiang Han**, et al.
-
-- ``Information Sciences 2024`` [MAB-RP: A Multi-Armed Bandit based workers selection scheme for accurate data collection in crowdsensing](https://www.sciencedirect.com/science/article/abs/pii/S0020025524004675)  
-Yuwei Lou, Jianheng Tang, **Feijiang Han**, Anfeng Liu, et al.
-
-- ``Information and Software Technology 2024`` [Fctree: Visualization of function calls in execution](https://www.sciencedirect.com/science/article/pii/S0950584924001502)  
-Fei Zhou, Yifan Fan, Shengchao Lv, Lingxiao Jiang, Zhuo Chen, Jingui Yuan, **Feijiang Han**, et al.
-
-- ``IEEE IoT Journal 2023`` [CRL-MABA: a completion rate learning-based accurate data collection scheme in large-scale energy internet](https://ieeexplore.ieee.org/abstract/document/10375700)  
-Kejia Fan, Jianheng Tang, Wenbin Xie, **Feijiang Han**, Yuwei Huang, et al.
-
-- ``IEEE IoT Journal 2023`` [BTV-CMAB: A bi-directional trust verification-based combinatorial multiarmed bandit scheme for mobile crowdsourcing](https://ieeexplore.ieee.org/abstract/document/10302275/)  
-Jianheng Tang, Kejia Fan, Wenbin Xie, **Feijiang Han**, et al.
-
-- ``Computer Communications 2023`` [A Semi-supervised Sensing Rate Learning based CMAB scheme to combat COVID-19 by trustful data collection in the crowd](https://www.sciencedirect.com/science/article/pii/S0140366423001433)  
-Jianheng Tang, Kejia Fan, Wenbin Xie, Lingxiao Zeng, **Feijiang Han**, et al.
 
 </div>
