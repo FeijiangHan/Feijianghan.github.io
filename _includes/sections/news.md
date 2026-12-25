@@ -4,6 +4,8 @@
 
 <div class="news-scroll" role="region" aria-label="News and milestones, scroll for older updates" tabindex="0" markdown="1">
 
+- *December 2026*: &nbsp;🤝 I will serve as an **Associate Chair** for **ICML 2027**.
+- *December 2026*: &nbsp;🎉 In Summer 2027, I will intern at **Google** in Sunnyvale, CA.
 - *December 2026*: &nbsp;🎉 **ICLR 2027 x 1**
 - *October 2026*: &nbsp;🔬 Released **ICA Lens**, a practical approach to discovering interpretable directions in language models through non-Gaussianity. [Paper](https://arxiv.org/abs/2606.11722) · [X post](https://x.com/feijianghan/status/2112654366599504277)
 - *May 2026*: &nbsp;🎓 Graduated from the **University of Pennsylvania**!
