@@ -26,8 +26,6 @@ Previously, I received my master’s degree from the University of Pennsylvania 
 
 I will serve as an Associate Chair for ICML 2027 and spend summer 2027 at <img src="/images/google.webp" width="64" height="64" decoding="async" alt="" class="inline-logo"> Google in Sunnyvale, CA.
 
-*Make understanding AI a practical way to improve AI.*
-
 My research spans three complementary directions:
 
 <div style="display: flex; gap: 2em; align-items: flex-start; margin: 2em 0; flex-wrap: wrap;">
