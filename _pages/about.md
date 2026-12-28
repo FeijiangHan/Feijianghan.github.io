@@ -10,13 +10,25 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a first-year CS Ph.D. student at the University of Maryland <img src="/images/umd.webp" width="64" height="64" decoding="async" alt="" class="inline-logo">, working with [Prof. Furong Huang](https://furong-huang.com/) and collaborating with [Prof. Sarah Wiegreffe](https://sarahwie.github.io/). I received my master’s degree from the University of Pennsylvania <img src="/images/upenn.webp" width="64" height="55" decoding="async" alt="" class="inline-logo">, where I worked with [Prof. Chris Callison-Burch](https://www.cis.upenn.edu/~ccb/), [Prof. Lyle Ungar](https://www.cis.upenn.edu/~ungar/), [Delip Rao](https://deliprao.com/), and [Dr. Xiaodong Yu](https://www.xiaodongyu.me/). 
+<!-- I am a first-year CS Ph.D. student at the University of Maryland <img src="/images/umd.webp" width="64" height="64" decoding="async" alt="" class="inline-logo">, working with [Prof. Furong Huang](https://furong-huang.com/) and collaborating with [Prof. Sarah Wiegreffe](https://sarahwie.github.io/). I received my master’s degree from the University of Pennsylvania <img src="/images/upenn.webp" width="64" height="55" decoding="async" alt="" class="inline-logo">, where I worked with [Prof. Chris Callison-Burch](https://www.cis.upenn.edu/~ccb/), [Prof. Lyle Ungar](https://www.cis.upenn.edu/~ungar/), [Delip Rao](https://deliprao.com/), and [Dr. Xiaodong Yu](https://www.xiaodongyu.me/). I will serve as an Associate Chair for ICML 2027. In Summer 2027, I will intern at <img src="/images/google.webp" width="64" height="64" decoding="async" alt="" class="inline-logo"> Google in Sunnyvale, CA.
 
-**Goal:** Build mechanism-guided AI systems that can understand the world, improve themselves, and still remain understandable and controllable to humans. 
+**Goal:** Make understanding LLMs a practical way to improve LLMs.
 
-**Research:** {LLMs, Mechanistic Interpretability, Agents}
+**Research:** Actionable Mechanistic Interpretability ·  · LLMs Agents
 
-My past work spans three complementary directions:
+My past work spans three complementary directions: -->
+
+I am a Ph.D. student in Computer Science at the University of Maryland <img src="/images/umd.webp" width="64" height="64" decoding="async" alt="" class="inline-logo">, advised by [Furong Huang](https://furong-huang.com/) and working closely with [Sarah Wiegreffe](https://sarahwie.github.io/).
+
+My research lies at the intersection of **mechanistic interpretability, model adaptation, and AI agents**. I am interested in how understanding the internal mechanisms of language models can help us improve them and, ultimately, help them improve themselves.
+
+Previously, I received my master’s degree from the University of Pennsylvania <img src="/images/upenn.webp" width="64" height="55" decoding="async" alt="" class="inline-logo">, where I worked with [Chris Callison-Burch](https://www.cis.upenn.edu/~ccb/), [Lyle Ungar](https://www.cis.upenn.edu/~ungar/), [Delip Rao](https://deliprao.com/), and [Xiaodong Yu](https://www.xiaodongyu.me/).
+
+I will serve as an Associate Chair for ICML 2027 and spend summer 2027 at <img src="/images/google.webp" width="64" height="64" decoding="async" alt="" class="inline-logo"> Google in Sunnyvale, CA.
+
+*Make understanding AI a practical way to improve AI.*
+
+My research spans three complementary directions:
 
 <div style="display: flex; gap: 2em; align-items: flex-start; margin: 2em 0; flex-wrap: wrap;">
   <div style="flex: 1; min-width: min(300px, 100%); max-width: 500px;">
@@ -33,7 +45,7 @@ My past work spans three complementary directions:
         </span>
       </li>
       <li>
-        <strong>2. Model Adaptation and Alignment</strong>: I adapt foundation models into domain experts for settings where general models still struggle. Recent work includes the first fully LaTeX-derived layout annotation pipeline for large-scale document understanding (<a href="https://www.cis.upenn.edu/~ccb/publications/latex2layout.pdf">LaTeX2Layout, AAAI 2026</a>), LLM-based systems for million-token malicious code analysis (<a href="https://arxiv.org/abs/2504.13811v3">WebShell Detection, COLM 2025</a>; <a href="https://arxiv.org/abs/2512.05288">WebShell Classification, AAAI 2026</a>), and a compact, reliable verifier for scientific claims (<a href="https://arxiv.org/abs/2604.01652">ThinknCheck, NLDB 2026</a>).<br>
+        <strong>2. Model Adaptation and Alignment</strong>: I adapt foundation models into domain experts for settings where general models still struggle. I’m also interested in how looped transformers and weight-space programming can give models new skills. Recent work includes the first fully LaTeX-derived layout annotation pipeline for large-scale document understanding (<a href="https://www.cis.upenn.edu/~ccb/publications/latex2layout.pdf">LaTeX2Layout, AAAI 2026</a>), LLM-based systems for million-token malicious code analysis (<a href="https://arxiv.org/abs/2504.13811v3">WebShell Detection, COLM 2025</a>; <a href="https://arxiv.org/abs/2512.05288">WebShell Classification, AAAI 2026</a>), and a compact, reliable verifier for scientific claims (<a href="https://arxiv.org/abs/2604.01652">ThinknCheck, NLDB 2026</a>).<br>
         <span style="font-size: 0.95em; color: #6B7280;">
           (<a href="#why-i-care-about-model-adaptation" style="color: #5B6E91;">Why I care about model adaptation</a>)
         </span>
@@ -58,12 +70,16 @@ If our research interests align and you would like to collaborate, ask for advic
 <summary><strong>Why I care about interpretability</strong></summary>
 <div markdown="1">
 
-<details>
+<div markdown="1"><details>
 <summary><strong>My current views</strong></summary>
 <div><div style="margin: .8em 0 1.2em; padding: 1em 1.4em; background: #f8f9fb; border-left: 3px solid #d1d5db; border-radius: 6px; color: #4b5563; font-size: 0.95em; line-height: 1.7;">
-Interpretability matters for the goal of recursive self-improvement (RSI), but using it to actually guide how models and agents optimize themselves is a hard problem.
-Imagine you are in the middle of a final exam, and I hand you a brain scanner that shows exactly what you are thinking right now. Would that help you solve the problem? Probably not.
-That is why I think we need to move beyond the traditional, model-level view of interpretability.
+<strong>My bets for interpretability in 2027</strong>
+<ol style="margin: .6em 0 0; padding-left: 1.4em;">
+  <li style="margin-bottom: .8em;"><strong>Start with the model’s own components.</strong> Goodfire’s work on <a href="https://www.goodfire.com/research/neuron-based-attention-might-just-work">attention</a> and <a href="https://www.goodfire.com/research/neurons-as-an-interpretable-basis">MLP neurons</a> makes me optimistic about using both to debug agents. When an agent picks the wrong tool, I’d like to trace that decision through the model without first training a large sparse autoencoder.</li>
+  <li style="margin-bottom: .8em;"><strong>Finding something to interpret has never felt like the bottleneck to me.</strong> The hard parts are labeling features accurately at scale, testing whether those labels hold up on new inputs, and turning what we learn into measurable gains in model performance.</li>
+  <li style="margin-bottom: .8em;"><strong>Make mechanistic interpretability actionable.</strong> I <a href="https://x.com/feijianghan/status/2129019557012557828">joked on X</a> that doing pure mech interp might be a pretty good way to end up unemployed.</li>
+  <li><strong>Study failures as they emerge.</strong> I see more promise in understanding what a model will learn from its data and <a href="https://www.goodfire.com/research/mechanistic-shaping">shaping what it learns during training</a> than in waiting for the final checkpoint. Before a training run, can we predict which examples will teach the model to flatter its users?</li>
+</ol>
 </div></div>
 </details>
 
@@ -81,8 +97,6 @@ More practically, interpretability also serves a long-term goal: building AI sys
 I often think about how physics matured. First came careful observations (Tycho Brahe). Then hypotheses (Kepler). Then principles (Newton). AI has made huge empirical progress, and I really like the current mechanistic interpretability line of work: logit lens analyses, sparse autoencoders, circuit discovery, and the recent work from Anthropic. But we are still far from that Newton stage.
 
 The questions I want to ask are closer to training dynamics and model architecture. Why do compositional features and circuits appear after training? Why do we sometimes see sparsity, low-rank structure, or cleanly separated factors inside a model? Can we explain these outcomes from gradient-based learning, instead of only opening the model after training and collecting evidence?
-
-This is why I like papers such as [Learning Dynamics of LLM Finetuning](https://openreview.net/forum?id=tPNHOoZFl9) and [Why DPO is a Misspecified Estimator and How to Fix It](https://openreview.net/forum?id=btEiAfnLsX). They try to explain concrete failure modes in post-training, such as why SFT can increase hallucination and why DPO can degrade over time.
 
 My hope is that interpretability can slowly move from biology-style observation to physics-style reasoning. 
 In the near term, I care most about making interpretability actionable. A good explanation should help us localize the issue, steer the behavior, and improve the model.
@@ -105,7 +119,8 @@ In the near term, I care most about making interpretability actionable. A good e
 <details>
 <summary><strong>My current views</strong></summary>
 <div><div style="margin: .8em 0 1.2em; padding: 1em 1.4em; background: #f8f9fb; border-left: 3px solid #d1d5db; border-radius: 6px; color: #4b5563; font-size: 0.95em; line-height: 1.7;">
-My current interest leans toward scientific understanding with LLMs: processing millions-page papers, conducting deep research, parsing PDF documents, verifying scientific claims, and building AI scientists and reviewers. I do not think LLMs are always the elegant solution for any application. Traditional deep learning models already handle many of tasks reasonably well. I prefer to focus on problems where prior methods were nearly unworkable and where LLMs can genuinely move the needle from failing to competitive or strong.
+My current interest leans toward scientific understanding with LLMs: processing millions-page papers, conducting deep research, parsing PDF documents, verifying scientific claims, and building AI scientists and reviewers. I do not think LLMs are always the elegant solution for any application. Traditional deep learning models already handle many of tasks reasonably well. I prefer to focus on problems where prior methods were nearly unworkable and where LLMs can genuinely move the needle from failing to competitive or strong. 
+More recently, I have also become interested in looped transformers. <a href="https://docs.z.ai/guides/llm/glm-5.4">GLM-5.4</a> and <a href="https://x.com/elonmusk/status/2136222634945790377">xAI’s choice of a looped model for Grok 4.8</a> make me curious about the training side. When a model learns to reuse the same layers, what does it learn to do differently on the second pass?
 </div></div>
 </details>
 
