@@ -18,23 +18,17 @@ redirect_from:
 
 My past work spans three complementary directions: -->
 
-I am a Ph.D. student in Computer Science at the University of Maryland <img src="/images/umd.webp" width="64" height="64" decoding="async" alt="" class="inline-logo">, advised by [Furong Huang](https://furong-huang.com/) and working closely with [Sarah Wiegreffe](https://sarahwie.github.io/).
-
-My research lies at the intersection of **mechanistic interpretability, model adaptation, and AI agents**. I am interested in how understanding the internal mechanisms of language models can help us improve them and, ultimately, help them improve themselves.
-
-Previously, I received my master’s degree from the University of Pennsylvania <img src="/images/upenn.webp" width="64" height="55" decoding="async" alt="" class="inline-logo">, where I worked with [Chris Callison-Burch](https://www.cis.upenn.edu/~ccb/), [Lyle Ungar](https://www.cis.upenn.edu/~ungar/), [Delip Rao](https://deliprao.com/), and [Xiaodong Yu](https://www.xiaodongyu.me/).
-
-I will serve as an Associate Chair for ICML 2027 and spend summer 2027 at <img src="/images/google.webp" width="64" height="64" decoding="async" alt="" class="inline-logo"> Google in Sunnyvale, CA.
+I am a Ph.D. student in Computer Science at the University of Maryland <img src="/images/umd.webp" width="64" height="64" decoding="async" alt="" class="inline-logo">, advised by [Furong Huang](https://furong-huang.com/) and working closely with [Sarah Wiegreffe](https://sarahwie.github.io/). My research lies at the intersection of **mechanistic interpretability, model adaptation, and AI agents**. I am interested in how understanding the internal mechanisms of language models can help us improve them and, ultimately, help them improve themselves. Previously, I received my master’s degree from the University of Pennsylvania <img src="/images/upenn.webp" width="64" height="55" decoding="async" alt="" class="inline-logo">, where I worked with [Chris Callison-Burch](https://www.cis.upenn.edu/~ccb/), [Lyle Ungar](https://www.cis.upenn.edu/~ungar/), [Delip Rao](https://deliprao.com/), and [Xiaodong Yu](https://www.xiaodongyu.me/). I will serve as an Associate Chair for ICML 2027 and spend summer 2027 at <img src="/images/google.webp" width="64" height="64" decoding="async" alt="" class="inline-logo"> Google in Sunnyvale, CA.
 
 My research spans three complementary directions:
 
-<div style="display: flex; gap: 2em; align-items: flex-start; margin: 2em 0; flex-wrap: wrap;">
-  <div style="flex: 1; min-width: min(300px, 100%); max-width: 500px;">
+<div class="research-overview">
+  <div class="research-overview-figure">
     <img src="/images/research-pipeline.webp" alt="Research directions: Actionable MI, Model Adaptation, and Agent RSI & Interpretability" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 1px 5px rgba(0,0,0,0.06);" width="1024" height="1024" decoding="async">
     <p style="margin-top: 0.5em; color: #666; font-size: 0.9em; font-style: italic; text-align: center;">If I become a PI in the future, I will found the Effective Efficient Explainable (E<sup>3</sup>) AI Lab.</p>
   </div>
-  <div style="flex: 1; min-width: min(300px, 100%);">
-    <ul style="list-style: none; padding-left: 0; margin: 0;">
+  <div class="research-overview-text">
+    <ul>
       <li style="margin-bottom: 1.5em;">
         <strong>1. Mechanism-driven Understanding and Optimization</strong>: I study the internals of LLMs and VLMs. I believe interpretability should help us optimize and control models, not just describe them after the fact. Recent work includes revisiting ICA as a compact first lens for exploring interpretable directions in LLM activations without training another sparse dictionary (<a href="https://liusida.github.io/ica-lens-paper/">ICALens, ICLR 2027</a>), understanding why attention sinks emerge and how to steer them (<a href="https://arxiv.org/abs/2505.11739">ZeroTuning, ICLR 2026</a>), diagnosing comprehension failures through the lens of attention (<a href="https://arxiv.org/abs/2504.09402v2">SSR, ICASSP 2026</a>), and organizing actionable mechanistic interpretability in LLMs into a unified framework (<a href="https://arxiv.org/abs/2601.14004">Locate, Steer, and Improve, ACL 2026</a>).<br>
         <!-- <span style="color: red;">(More: <a href="#why-i-care-about-interpretability" style="color: red;">Why I care about interpretability</a>)</span> -->
@@ -68,7 +62,7 @@ If our research interests align and you would like to collaborate, ask for advic
 <summary><strong>Why I care about interpretability</strong></summary>
 <div markdown="1">
 
-<div markdown="1"><details>
+<details>
 <summary><strong>My current views</strong></summary>
 <div><div style="margin: .8em 0 1.2em; padding: 1em 1.4em; background: #f8f9fb; border-left: 3px solid #d1d5db; border-radius: 6px; color: #4b5563; font-size: 0.95em; line-height: 1.7;">
 <strong>My bets for interpretability in 2027</strong>

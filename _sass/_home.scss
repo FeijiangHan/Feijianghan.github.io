@@ -201,8 +201,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .news-scroll:focus
 .name-say-btn:hover, .name-say-btn:focus-visible { background: #eef3fa; color: #224b8d; }
 .name-say-btn.is-playing { color: #224b8d; background: #e8eff8; }
 .name-say-tip {
-  visibility: hidden; position: absolute; bottom: calc(100% + 6px); left: 50%;
-  transform: translateX(-50%); padding: .3em .6em; border-radius: 4px; background: #273445;
+  visibility: hidden; position: absolute; bottom: calc(100% + 6px); left: 0;
+  padding: .3em .6em; border-radius: 4px; background: #273445;
   color: #fff; font-size: .9rem; font-weight: 400; line-height: 1.4; white-space: nowrap;
   pointer-events: none; z-index: 30;
 }
@@ -272,7 +272,11 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
   .masthead { background-color: rgba(255, 255, 255, .88); -webkit-backdrop-filter: saturate(180%) blur(12px); backdrop-filter: saturate(180%) blur(12px); }
 }
 .masthead__menu-item a { transition: color .15s ease; }
-.inline-logo { display: inline-block; width: 1.35em; height: auto; margin: 0 .05em; vertical-align: -.27em; box-shadow: none; }
+.inline-logo { display: inline-block; width: 1.05em; height: auto; margin: 0 .05em; vertical-align: -.16em; box-shadow: none; }
+.research-overview { display: flex; gap: 2em; align-items: center; margin: 2em 0; flex-wrap: wrap; }
+.research-overview-figure { flex: 1 1 280px; min-width: min(300px, 100%); max-width: 500px; }
+.research-overview-text { flex: 1 1 320px; min-width: min(300px, 100%); }
+.research-overview-text ul { list-style: none; padding-left: 0; margin: 0; }
 
 .page__content { line-height: 1.65; }
 .page__content h1, .page__content .section-heading {
@@ -313,7 +317,7 @@ details[open] > :not(summary) { animation: details-reveal .2s ease-out; }
 @media (min-width: 925px) {
   .sidebar { font-size: .94em; }
   .author__urls li, .author__urls a, .profile-meta span { white-space: normal; }
-  .sidebar.sticky { max-height: calc(100vh - 6em); overflow-y: auto; scrollbar-width: none; }
+  .sidebar.sticky { max-height: calc(100vh - 6em); overflow-x: hidden; overflow-y: auto; scrollbar-width: none; }
   .sidebar.sticky::-webkit-scrollbar { display: none; }
 }
 @media (max-width: 767px) {
